@@ -1,51 +1,51 @@
-// alert("Hello word")
+alert("Hello word")
 
-// confirm("voulez-vous supprimer?")
+confirm("voulez-vous supprimer?")
 
-// prompt("votre npm svp!")
+prompt("votre npm svp!")
 
 
 
-// let nom = prompt("Votre nom SVP");
+let nom = prompt("Votre nom SVP");
 
-// let confirmer= confirm("Etez-Vous " + nom);
+let confirmer= confirm("Etez-Vous " + nom);
 
-// if(confirmer == true){
-//     alert("Bienvenue " + nom);
+if(confirmer == true){
+    alert("Bienvenue " + nom);
     
-// }
-// else{
-//     alert("Desole")
-// }
+}
+else{
+    alert("Desole")
+}
 
-// const password = 'Dylan';
-// const noms = 'Ardy'
-
-
-// let psw = prompt("Entre votre mot de passe:")
-// let nom = prompt("Votre nom SVP:")
-// if (password === psw && noms === nom){
-//     alert('welcome '+ nom);
-// }
-// else{
-//     alert("Vous n'avez pas acces")
-// }
+const password = 'Dylan';
+const noms = 'Ardy'
 
 
-// let note = prompt('Entre votre Note:')
+let psw = prompt("Entre votre mot de passe:")
+let nom = prompt("Votre nom SVP:")
+if (password === psw && noms === nom){
+    alert('welcome '+ nom);
+}
+else{
+    alert("Vous n'avez pas acces")
+}
 
-// if(note >= 0 && note < 50){
-//     alert('Mediocre')
-// }
-// else if(note >= 50 && note < 70){
-//     alert("Reusii")
-// }
-// else if(note >= 70 && note <= 100){
-//     alert('Excellent')
-// }
-// else{
-//     alert('Entre un vrai Valeur')
-// }
+
+let note = prompt('Entre votre Note:')
+
+if(note >= 0 && note < 50){
+    alert('Mediocre')
+}
+else if(note >= 50 && note < 70){
+    alert("Reusii")
+}
+else if(note >= 70 && note <= 100){
+    alert('Excellent')
+}
+else{
+    alert('Entre un vrai Valeur')
+}
 
 
 //avec case..
