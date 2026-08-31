@@ -82,3 +82,85 @@ switch(jour){
     default:
         alert('Ce jour n\'existe pas')
 }
+
+
+
+let state  = true;
+let connect;
+
+if (state === true){
+    connect = "Yes";
+
+}
+else{
+    connect = "No";
+}
+
+let state  = true;
+let connect = state ? "Yes" : "No"
+
+alert(connect);
+
+let nombre = 0;
+while(nombre <= 10){
+    console.log(nombre);
+    nombre++;
+}
+
+let nombre = 11;
+
+do{
+    console.log(nombre);
+    nombre++;
+} while(nombre <= 10 )
+
+
+const password = "Dylan123"
+
+ let psw = prompt("Entre vos mot de passe")
+while( psw === password){
+    alert("Bienvenue Ravi de vous avoir!!")
+}
+
+
+const password = "Dylan123";
+let psw = prompt("Entrez votre mot de passe");
+let n = 3;
+//si on veux utilise psw dans paranthese cad que il est true il contient d'element ou bien il n'est pas null  
+while (psw) {
+  if (psw === password) {
+    alert("Bienvenue Ravi de vous avoir!!");
+    break;
+
+  }else{
+    if(n == 1){
+        alert('vous avez le nombre de tentatives. reessayer plus tard.')
+        break;
+    }else{
+        n--
+        psw = prompt('Votre mdp est incorect, il vous reste : '+n+' tentantives')
+    }
+  }
+}
+
+function hello(){
+    alert("Hello World")
+}
+
+hello()
+
+function calcul(){
+    let n1 = 3;
+    let n2 = 5;
+     
+    let somme = n1 + n2 ;
+
+    return somme;
+    
+}
+
+// let Result = calcul();
+
+// alert (Result)
+
+alert(calcul())
