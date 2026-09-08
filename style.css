@@ -1,0 +1,56 @@
+.link{
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+}
+
+.link-btn{
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: rgb(16, 178, 233);
+}
+#modal{
+    position: absolute;
+    /* inset 0 veut dire top,bottom,right and left 0 */
+    inset: 0;
+    background-color: rgb(0, 0, 0, 0.512);
+}
+
+#modal-content{
+    width: 60%;
+    margin: auto;
+    margin-top: 100px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-body{
+    padding: 20px;
+}
+
+.hidden{
+    display: none;
+}
+.show{
+    display: block;
+}
+
+.modal-footer{
+    padding: 20px;
+    border-top: 1px solid gray;
+}
+
+.btn{
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: black;
+}
+
+.btn-danger{
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
